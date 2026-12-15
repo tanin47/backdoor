@@ -44,14 +44,7 @@ Try the live demo at: [backdooradmin.app](https://backdooradmin.app)
 Desktop app version (great for personal use)
 ---------------------------------------------
 
-| Platform              | Direct Download                                                                                 | App Store                                                                                                                               |
-|-----------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| MacOS (Apple Silicon) | 🟢 [Link](https://github.com/tanin47/backdoor/releases/download/desktop-1.1.3/Backdoor-1.1.dmg) | [![Download from Mac App Store](./readme/download-button.svg)](https://apps.apple.com/us/app/backdoor-database-tool/id6755612631?mt=12) |
-| Windows               | 🟢 [Link](https://github.com/tanin47/backdoor/releases/download/desktop-1.1.3/Backdoor-1.1.msi) | [![Download from Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/xpffkhnn08lsrn) |
-| Linux                 | 🟡 In Progress                                                                                  | N/A                                                                                                                                     |
-| MacOS (Intel)         | 🔜 Coming Soon                                                                                  | 🔜 Coming Soon                                                                                                                          |
-
-Please see our [Privacy Policy](./PRIVACY_POLICY.md)
+The Backdoor desktop has been deprecated. [Superintendent](https://superintendent.app) supports databases and supersedes Backdoor.
 
 Self-hostable version (great for teams)
 ----------------------------------------
