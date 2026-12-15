@@ -44,7 +44,7 @@ Try the live demo at: [backdooradmin.app](https://backdooradmin.app)
 Desktop app version (great for personal use)
 ---------------------------------------------
 
-The Backdoor desktop has been deprecated. [Superintendent](https://superintendent.app) supersedes support databases and supersedes Backdoor.
+The Backdoor desktop has been deprecated. [Superintendent](https://superintendent.app) supports databases and supersedes Backdoor.
 
 Self-hostable version (great for teams)
 ----------------------------------------
